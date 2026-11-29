@@ -519,6 +519,20 @@
 a.contact-row:hover {
   color: var(--blue);
 }
+a.contact-row:hover {
+  color: var(--blue);
+}
+
+/* Email bisa diklik menuju Gmail */
+.contact-row[href*="mail.google.com"] {
+  color: var(--muted);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.contact-row[href*="mail.google.com"]:hover {
+  color: var(--blue);
+}
 
 .location {
   display: flex;
