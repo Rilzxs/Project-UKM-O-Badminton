@@ -35,10 +35,65 @@
         <button type="button" class="chip" data-filter="video" aria-pressed="false">Video</button>
       </div>
       <section class="info-list" id="daftar" aria-label="Daftar latihan dan materi">
-        <article class="info-item" data-category="latihan"><img class="info-item__icon" src="../assets/icons/calendar-days.svg" alt=""><div class="info-item__body"><h3 class="info-item__title">Program Latihan Mingguan</h3><p class="info-item__sub">12 Mei 2025</p></div><img class="info-item__chevron" src="../assets/icons/chevron-right.svg" alt=""></article>
-        <article class="info-item" data-category="materi"><img class="info-item__icon" src="../assets/icons/calendar-days.svg" alt=""><div class="info-item__body"><h3 class="info-item__title">Materi Teknik Pukulan</h3><p class="info-item__sub">10 Mei 2025</p></div><img class="info-item__chevron" src="../assets/icons/chevron-right.svg" alt=""></article>
-        <article class="info-item" data-category="latihan"><img class="info-item__icon" src="../assets/icons/calendar-days.svg" alt=""><div class="info-item__body"><h3 class="info-item__title">Latihan Fisik &amp; Kondisi</h3><p class="info-item__sub">5 Mei 2025</p></div><img class="info-item__chevron" src="../assets/icons/chevron-right.svg" alt=""></article>
-        <article class="info-item" data-category="video"><img class="info-item__icon" src="../assets/icons/calendar-days.svg" alt=""><div class="info-item__body"><h3 class="info-item__title">Video Latihan</h3><p class="info-item__sub">2 Mei 2025</p></div><img class="info-item__chevron" src="../assets/icons/chevron-right.svg" alt=""></article>
+  <article class="info-item" data-category="latihan" role="button" tabindex="0"
+         data-jadwal="Setiap hari Kamis"
+         data-waktu="19.00–22.00"
+         data-lokasi="GOR DJOEANG 45">
+
+  <!-- logo kalender -->
+  <img class="info-item__icon" src="../assets/icons/calendar-days.svg" alt="">
+
+  <!-- judul dan tanggal -->
+  <div class="info-item__body">
+    <h3 class="info-item__title">Program Latihan Mingguan</h3>
+    <p class="info-item__sub">2026</p>
+  </div>
+
+  <!-- tanda panah -->
+  <img class="info-item__chevron" src="../assets/icons/chevron-right.svg" alt="">
+</article>
+        <article class="info-item" data-category="materi" role="button" tabindex="0"
+         data-materi="Drive, Dropshot, Long Ball, Netting, Servis Forehand, Servis Backhand, Smash">
+
+  <img class="info-item__icon" src="../assets/icons/calendar-days.svg" alt="">
+
+  <div class="info-item__body">
+    <h3 class="info-item__title">Materi Teknik Pukulan</h3>
+    <p class="info-item__sub">2026</p>
+  </div>
+
+  <img class="info-item__chevron" src="../assets/icons/chevron-right.svg" alt="">
+</article>
+       <article class="info-item" data-category="latihan" role="button" tabindex="0"
+         data-latihan="Jogging: Berlari santai mengelilingi lapangan untuk meningkatkan kebugaran.;
+                       Lompat Tali: Lompat tali untuk melatih daya tahan dan kelincahan kaki.;
+                       Footwork (Gerakan Kaki): Latihan langkah ke depan, samping, dan belakang lapangan.;
+                       Latihan Interval: Lari cepat dan lari pelan secara bergantian.;
+                       Shuttle Run: Lari bolak-balik untuk melatih kecepatan dan perubahan arah.;
+                       Latihan Kekuatan: Push up, sit up, squat, dan plank.">
+
+  <img class="info-item__icon" src="../assets/icons/calendar-days.svg" alt="">
+
+  <div class="info-item__body">
+    <h3 class="info-item__title">Latihan Fisik &amp; Kondisi</h3>
+    <p class="info-item__sub">2026</p>
+  </div>
+
+  <img class="info-item__chevron" src="../assets/icons/chevron-right.svg" alt="">
+</article>
+       <article class="info-item" data-category="video" role="button" tabindex="0"
+         data-detail="Latihan harian"
+         data-video="../assets/video/Video-latihan.mp4,../assets/video/Video-latihan2.mp4">
+
+  <img class="info-item__icon" src="../assets/icons/calendar-days.svg" alt="">
+
+  <div class="info-item__body">
+    <h3 class="info-item__title">Video Latihan</h3>
+    <p class="info-item__sub">2026</p>
+  </div>
+
+  <img class="info-item__chevron" src="../assets/icons/chevron-right.svg" alt="">
+</article>
       </section>
     </main>
   </div>
@@ -57,6 +112,18 @@
     </div>
   </footer>
 </div>
+<dialog class="popup" id="popup">
+  <h2 id="popupJudul"></h2>
+  <p class="popup__tanggal" id="popupTanggal"></p>
+  <dl class="popup__info" id="popupInfo"></dl>
+  <p id="popupDetail"></p>
+  <div id="popupVideo"></div>
+  <button type="button" class="popup__tutup" id="btnTutup">Tutup</button>
+</dialog>
+<dialog class="zoom" id="zoom">
+  <img id="zoomGambar" src="" alt="">
+</dialog>
 <script src="../js/filter.js"></script>
+<script src="../js/latihan-materi-detail.js"></script>
 </body>
 </html>
