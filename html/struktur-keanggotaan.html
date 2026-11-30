@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="../css/base.css">
   <link rel="stylesheet" href="../css/layout.css">
   <link rel="stylesheet" href="../css/anggota.css">
+  <link rel="stylesheet" href="../css/struktur.css">
 </head>
 <body>
 <div class="page">
@@ -32,10 +33,30 @@
         <p class="page-head__sub page-head__sub--lg">Mengenal pengurus dan pembagian anggota UKM-O Badminton.</p>
       </div>
 
-      <section class="org" aria-label="Bagan organisasi">
-        <div class="org__box"><img src="../assets/icons/user-round.svg" alt=""><p class="org__role">Ketua</p></div>
-        <div class="org__line" aria-hidden="true"></div>
-        <div class="org__box org__box--wide"><img src="../assets/icons/contact-round.svg" alt=""><p class="org__role">Bendahara</p></div>
+      <section class="bagan" aria-label="Bagan organisasi">
+        <p class="bagan__title">Pengurus UKM-O Badminton</p>
+
+        <div class="pengurus" role="button" tabindex="0" style="--fx:48%; --fy:30%"
+             data-foto="../assets/img/ketua.png" data-alt="Firas Al Musyaffa, CO Badminton (Ketua), MID'25">
+          <div class="pengurus__avatar"><img src="../assets/img/ketua.png" alt="" loading="lazy"></div>
+          <div class="pengurus__info">
+            <p class="pengurus__role">Ketua</p>
+            <h2 class="pengurus__name">Firas Al Musyaffa</h2>
+            <p class="pengurus__meta">CO Badminton &middot; MID'25</p>
+          </div>
+        </div>
+
+        <div class="bagan__line" aria-hidden="true"></div>
+
+        <div class="pengurus" role="button" tabindex="0" style="--fx:50%; --fy:24%"
+             data-foto="../assets/img/bendahara.png" data-alt="Athira Hana Naifa, Bendahara Badminton, MIK'25">
+          <div class="pengurus__avatar"><img src="../assets/img/bendahara.png" alt="" loading="lazy"></div>
+          <div class="pengurus__info">
+            <p class="pengurus__role">Bendahara</p>
+            <h2 class="pengurus__name">Athira Hana Naifa</h2>
+            <p class="pengurus__meta">Bendahara Badminton &middot; MIK'25</p>
+          </div>
+        </div>
       </section>
     </main>
   </div>
@@ -54,5 +75,31 @@
     </div>
   </footer>
 </div>
+
+<dialog class="lightbox" id="lightbox" aria-label="Foto pengurus">
+  <img class="lightbox__img" id="lightbox-img" src="" alt="">
+</dialog>
+
+<script>
+  (function () {
+    var box = document.getElementById('lightbox');
+    var big = document.getElementById('lightbox-img');
+
+    function buka(el) {
+      big.src = el.getAttribute('data-foto');
+      big.alt = el.getAttribute('data-alt') || '';
+      box.showModal();
+    }
+
+    document.querySelectorAll('.pengurus[data-foto]').forEach(function (el) {
+      el.addEventListener('click', function () { buka(el); });
+      el.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); buka(el); }
+      });
+    });
+
+    box.addEventListener('click', function () { box.close(); });
+  })();
+</script>
 </body>
 </html>
