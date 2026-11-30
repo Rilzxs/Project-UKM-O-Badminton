@@ -1176,3 +1176,22 @@ a.contact-row:hover {
     }
 
 }
+
+/* ICON NILAI DAN TUJUAN */
+.values__icon {
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #eaf3ff;
+  color: #1769b2;
+  margin-bottom: 14px;
+}
+
+.values__icon svg {
+  width: 23px;
+  height: 23px;
+  stroke-width: 1.8;
+}
