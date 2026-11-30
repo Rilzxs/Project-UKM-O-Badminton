@@ -153,3 +153,9 @@
   margin-bottom: 5px;
   font-weight: 400;
 }
+
+.feature-card__title {
+  display: block;
+  min-height: 2.8em;   
+  min-height: 2lh;    
+}
