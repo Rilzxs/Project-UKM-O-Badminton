@@ -21,7 +21,7 @@
 .brand__logo img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
 }
 
 .brand__name {
@@ -83,11 +83,30 @@ a.site-nav__link:hover {
  background: linear-gradient(180deg, #1e3a8a, #3b82f6);
 }
 
-/* penyeimbang 24px di kanan menu (slot ikon search pada desain) */
-.site-nav__spacer {
+.site-nav__burger {
   flex: none;
-  width: 24px;
-  height: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  gap: 5px;
+  width: 26px;
+  height: 26px;
+  cursor: pointer;
+  transition: opacity 0.2s ease-out;
+}
+
+.site-nav__burger span {
+  display: block;
+  width: 100%;
+  height: 2.5px;
+  background-color: #ffffff;
+  border-radius: 2px;
+}
+
+.site-nav__burger:hover {
+  opacity: 0.7;
 }
 
 /* ---------- footer ---------- */
@@ -98,6 +117,11 @@ a.site-nav__link:hover {
   height: 72px;
   padding: 0 48px;
   background: var(--grad-bar);
+}
+.site-footer .brand--sm .brand__logo:first-child {
+  overflow: visible;
+  border-radius: 0;
+  width: auto;
 }
 
 .social {
@@ -156,7 +180,7 @@ a.site-nav__link:hover {
 }
 
 /* ---------- area anggota (sidebar + konten) ---------- */
-.member {
+.mainpage {
   display: flex;
   flex: 1;
 }
@@ -173,8 +197,9 @@ a.site-nav__link:hover {
 
 .sidebar__profile {
   display: flex;
-  justify-content: flex-end;
-  padding-right: 10px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10px;
 }
 
 .sidebar__logo {
@@ -221,7 +246,7 @@ a.sidebar__link:hover {
   background: var(--blue);
 }
 
-.member__content {
+.mainpage__content {
   display: flex;
   flex: 1;
   flex-direction: column;
@@ -238,10 +263,6 @@ a.sidebar__link:hover {
     padding: 14px 20px;
   }
 
-  .site-nav__spacer {
-    display: none;
-  }
-
   .site-nav__menu {
     order: 3;
     width: 100%;
@@ -254,7 +275,7 @@ a.sidebar__link:hover {
     padding: 0 20px;
   }
 
-  .member {
+  .mainpage {
     flex-direction: column;
   }
 
@@ -265,7 +286,7 @@ a.sidebar__link:hover {
   }
 
   .sidebar__profile {
-    justify-content: flex-start;
+    justify-content: space-between;
   }
 
   .sidebar__menu {
@@ -277,7 +298,7 @@ a.sidebar__link:hover {
     height: 46px;
   }
 
-  .member__content {
+  .mainpage__content {
     padding: 28px 20px;
   }
 }

@@ -15,10 +15,15 @@
 </head>
 <body>
 <div class="page">
-  <div class="member">
+  <div class="mainpage">
     <aside class="sidebar">
-      <div class="sidebar__profile">
-        <a class="sidebar__logo" href="beranda.html" aria-label="Kembali ke Beranda"><img src="../assets/img/logo.png" alt="Logo UKM-O Badminton"></a>
+        <div class="sidebar__profile">
+        <div class="sidebar__logo"><img src="../assets/img/logo.png" alt="Logo UKM-O Badminton"></div>
+        <button type="button" class="site-nav__burger" data-kembali-publik aria-label="Kembali ke halaman" title="Kembali">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
       </div>
       <nav class="sidebar__menu" aria-label="Menu anggota">
         <a class="sidebar__link" href="dashboard.html"><img src="../assets/icons/side-layout-dashboard.svg" alt=""><span>Dashboard</span></a>
@@ -27,7 +32,7 @@
         <a class="sidebar__link" href="informasi-turnamen.html"><img src="../assets/icons/side-calendar-range.svg" alt=""><span>Informasi Turnamen</span></a>
       </nav>
     </aside>
-    <main class="member__content">
+    <main class="mainpage__content">
       <div class="page-head">
         <h1 class="page-head__title">Struktur Keanggotaan</h1>
         <p class="page-head__sub page-head__sub--lg">Mengenal pengurus dan pembagian anggota UKM-O Badminton.</p>
@@ -62,6 +67,7 @@
   </div>
   <footer class="site-footer">
     <div class="brand brand--sm">
+      <div class="brand__logo"><img src="../assets/img/logo-polije.png" alt="Logo Politeknik Negeri Jember"></div>
       <div class="brand__logo"><img src="../assets/img/logo.png" alt="Logo UKM-O Badminton"></div>
       <div>
         <p class="brand__name">UKM-O BADMINTON</p>
@@ -80,26 +86,7 @@
   <img class="lightbox__img" id="lightbox-img" src="" alt="">
 </dialog>
 
-<script>
-  (function () {
-    var box = document.getElementById('lightbox');
-    var big = document.getElementById('lightbox-img');
-
-    function buka(el) {
-      big.src = el.getAttribute('data-foto');
-      big.alt = el.getAttribute('data-alt') || '';
-      box.showModal();
-    }
-
-    document.querySelectorAll('.pengurus[data-foto]').forEach(function (el) {
-      el.addEventListener('click', function () { buka(el); });
-      el.addEventListener('keydown', function (e) {
-        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); buka(el); }
-      });
-    });
-
-    box.addEventListener('click', function () { box.close(); });
-  })();
-</script>
+<script src="../js/keanggotaan-detail.js"></script>
+<script src="../js/fungsi-burger.js"></script>
 </body>
 </html>

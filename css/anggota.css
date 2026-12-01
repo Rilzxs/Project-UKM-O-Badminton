@@ -177,3 +177,76 @@ a.info-item,
     gap: 16px;
   }
 }
+/* ---------- Pop-up latihan & materi ---------- */
+.info-item[role="button"] {
+  cursor: pointer;
+}
+
+.popup {
+  margin: auto;
+  width: 90%;
+  max-width: 560px;
+  border: none;
+  border-radius: var(--radius);
+  padding: 24px;
+}
+
+.popup::backdrop {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.popup p {
+  margin-top: 12px;
+  line-height: 1.6;
+}
+
+.popup .popup__tanggal {
+  color: var(--muted);
+}
+
+.popup__tutup {
+  display: block;
+  margin: 20px 0 0 auto;
+  padding: 12px 24px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: #2563eb;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+.popup__info { display: grid; grid-template-columns: 100px 1fr; gap: 10px; margin: 16px 0; }
+.popup__info dt { font-weight: 700; }
+.popup__info dd { margin: 0; }
+.popup { max-height: 85vh; overflow-y: auto; }
+.teknik { margin: 0 0 16px; }
+.teknik img {
+  display: block;
+  width: 100%;
+  height: 300px;
+  object-fit: contain;
+  background: #f1f5f9;
+  border-radius: 8px;
+  margin-bottom: 6px;
+}
+.teknik figcaption {
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.teknik img { cursor: zoom-in; }
+
+.zoom {
+  margin: auto;
+  padding: 0;
+  border: none;
+  background: transparent;
+  max-width: 95vw;
+  max-height: 95vh;
+}
+.zoom::backdrop { background: rgba(0, 0, 0, 0.85); }
+.zoom img {
+  display: block;
+  max-width: 95vw;
+  max-height: 95vh;
+  cursor: zoom-out;
+}
