@@ -90,6 +90,7 @@ a.site-nav__link:hover {
   justify-content: center;
   background: transparent;
   border: none;
+  padding: 0;
   gap: 5px;
   width: 26px;
   height: 26px;
@@ -190,7 +191,7 @@ a.site-nav__link:hover {
   flex: none;
   flex-direction: column;
   gap: 23px;
-  width: 300px;
+  width: 320px;
   padding: 28px 18px;
   background: var(--navy);
 }
@@ -198,11 +199,18 @@ a.site-nav__link:hover {
 .sidebar__profile {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  padding: 0 10px;
+  justify-content: flex-start;
+  padding: 0;
+  color: #fff;
+}
+
+.sidebar__profile > div:not(.sidebar__logo) {
+  margin-left: 10px;
+  margin-right: auto;
 }
 
 .sidebar__logo {
+  flex: none;
   display: block;
   width: 50px;
   height: 50px;
