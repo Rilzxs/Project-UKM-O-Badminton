@@ -21,7 +21,7 @@
 .brand__logo img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
 }
 
 .brand__name {
@@ -99,6 +99,11 @@ a.site-nav__link:hover {
   padding: 0 48px;
   background: var(--grad-bar);
 }
+.site-footer .brand--sm .brand__logo:first-child {
+  overflow: visible;
+  border-radius: 0;
+  width: auto;
+}
 
 .social {
   display: flex;
@@ -156,7 +161,7 @@ a.site-nav__link:hover {
 }
 
 /* ---------- area anggota (sidebar + konten) ---------- */
-.member {
+.mainpage {
   display: flex;
   flex: 1;
 }
@@ -221,7 +226,7 @@ a.sidebar__link:hover {
   background: var(--blue);
 }
 
-.member__content {
+.mainpage__content {
   display: flex;
   flex: 1;
   flex-direction: column;
@@ -254,7 +259,7 @@ a.sidebar__link:hover {
     padding: 0 20px;
   }
 
-  .member {
+  .mainpage {
     flex-direction: column;
   }
 
@@ -277,7 +282,7 @@ a.sidebar__link:hover {
     height: 46px;
   }
 
-  .member__content {
+  .mainpage__content {
     padding: 28px 20px;
   }
 }
