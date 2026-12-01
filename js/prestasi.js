@@ -30,7 +30,6 @@ function bukaModal(award) {
   modalUnit.textContent = award.dataset.unit;
 
   modal.classList.add("show");
-  document.body.style.overflow = "hidden";
 
 }
 
@@ -54,7 +53,6 @@ awards.forEach((award) => {
 // Fungsi menutup pop-up
 function tutupModal() {
   modal.classList.remove("show");
-  document.body.style.overflow = "";
 
   if (previousCard) {
     previousCard.focus();

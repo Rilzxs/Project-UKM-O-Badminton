@@ -62,7 +62,13 @@
   <img class="info-item__chevron" src="../assets/icons/chevron-right.svg" alt="">
 </article>
         <article class="info-item" data-category="materi" role="button" tabindex="0"
-         data-materi="Drive, Dropshot, Long Ball, Netting, Servis Forehand, Servis Backhand, Smash">
+         data-materi="Drive | Pukulan cepat dan mendatar setinggi net untuk menekan lawan dan menjaga tempo permainan tetap tinggi.;
+                      Dropshot | Pukulan tipuan halus yang mengarahkan kok jatuh sedekat mungkin di depan net area lawan.;
+                      Long Ball | Pukulan lambung tinggi jauh ke garis belakang lapangan lawan untuk mengatur ulang posisi bertahan.;
+                      Netting | Pukulan tipis di area depan net agar kok bergulir jatuh tipis di bidang permainan lawan.;
+                      Servis Forehand | Pukulan pembuka dari sisi depan badan dengan ayunan raket mengarah jauh ke belakang atau mendatar.;
+                      Servis Backhand | Pukulan pembuka dengan punggung tangan menghadap ke depan agar kok meluncur tipis di atas net.;
+                      Smash | Pukulan serangan keras dan menukik tajam ke bawah untuk mematikan langkah lawan secara langsung.">
 
   <img class="info-item__icon" src="../assets/icons/calendar-days.svg" alt="">
 
@@ -91,9 +97,9 @@
   <img class="info-item__chevron" src="../assets/icons/chevron-right.svg" alt="">
 </article>
        <article class="info-item" data-category="video" role="button" tabindex="0"
-         data-detail="Latihan harian"
-         data-video="../assets/video/Video-latihan.mp4,../assets/video/Video-latihan2.mp4">
-
+         data-lokasi="GOR Djoeang 45"
+         data-video="../assets/video/Video-latihan.mp4 | Sesi 1: Drill Pukulan & Kontrol Kok | Latihan pola pukulan dasar dan konsistensi pengembalian kok di lapangan.;
+                     ../assets/video/Video-latihan2.mp4 | Sesi 2: Simulasi Rally & Rotasi Ganda | Transisi posisi menyerang dan bertahan dalam tempo permainan.">
   <img class="info-item__icon" src="../assets/icons/calendar-days.svg" alt="">
 
   <div class="info-item__body">
@@ -123,12 +129,16 @@
   </footer>
 </div>
 <dialog class="popup" id="popup">
-  <h2 id="popupJudul"></h2>
-  <p class="popup__tanggal" id="popupTanggal"></p>
-  <dl class="popup__info" id="popupInfo"></dl>
-  <p id="popupDetail"></p>
-  <div id="popupVideo"></div>
-  <button type="button" class="popup__tutup" id="btnTutup">Tutup</button>
+  <div class="popup__box">
+    <h2 id="popupJudul" tabindex="-1"></h2>
+    <p class="popup__tanggal" id="popupTanggal"></p>
+    <dl class="popup__info" id="popupInfo"></dl>
+    <p id="popupDetail"></p>
+    <div id="popupVideo"></div>
+    <div class="popup__foot">
+      <button type="button" class="btn" id="btnTutup">Tutup</button>
+    </div>
+  </div>
 </dialog>
 <dialog class="zoom" id="zoom">
   <img id="zoomGambar" src="" alt="">
