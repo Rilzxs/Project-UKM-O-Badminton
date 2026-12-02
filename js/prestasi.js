@@ -10,6 +10,8 @@ const awards = document.querySelectorAll(
 
 // Mengambil elemen informasi pop-up
 const modalTitle = document.getElementById("modalTitle");
+const modalPhotoWrap = document.getElementById("modalPhotoWrap");
+const modalImage = document.getElementById("modalImage");
 const modalCategory = document.getElementById("modalCategory");
 const modalAchievement = document.getElementById("modalAchievement");
 const modalCompetition = document.getElementById("modalCompetition");
@@ -28,6 +30,21 @@ function bukaModal(award) {
   modalCompetition.textContent = award.dataset.competition;
   modalYear.textContent = award.dataset.year;
   modalUnit.textContent = award.dataset.unit;
+
+  if (modalPhotoWrap && modalImage) {
+    if (award.dataset.image) {
+      modalImage.src = award.dataset.image;
+      modalImage.alt = award.dataset.title || "Dokumentasi Prestasi";
+      modalImage.style.setProperty("--l", award.dataset.l || "0");
+      modalImage.style.setProperty("--t", award.dataset.t || "0");
+      modalImage.style.setProperty("--w", award.dataset.w || "425");
+      modalImage.style.setProperty("--h", award.dataset.h || "222");
+      modalPhotoWrap.hidden = false;
+    } else {
+      modalImage.src = "";
+      modalPhotoWrap.hidden = true;
+    }
+  }
 
   modal.classList.add("show");
 
