@@ -278,12 +278,14 @@ a.info-item,
 }
 
 .teknik img[alt="Drive"],
-.teknik img[alt="Long Ball"],
 .teknik img[alt="Smash"] {
   object-position: center 15%;
 }
 .teknik img[alt="Dropshot"] {
   object-position: center 70%;
+}
+.teknik img[alt="Long Ball"] {
+  object-position: center 5%;
 }
 
 .teknik__desc {

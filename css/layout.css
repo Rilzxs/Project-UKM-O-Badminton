@@ -6,7 +6,7 @@
 .brand {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   color: #fff;
 }
 
@@ -55,7 +55,7 @@
   justify-content: space-between;
   gap: 16px;
   height: 80px;
-  padding: 0 48px;
+  padding: 0 18px;
   background: var(--grad-bar);
   color: #fff;
 }
@@ -192,7 +192,7 @@ a.site-nav__link:hover {
   flex-direction: column;
   gap: 23px;
   width: 320px;
-  padding: 28px 18px;
+  padding: 0 18px 28px;
   background: var(--navy);
 }
 
@@ -200,6 +200,7 @@ a.site-nav__link:hover {
   display: flex;
   align-items: center;
   justify-content: flex-start;
+  height: 80px;
   padding: 0;
   color: #fff;
 }
@@ -290,11 +291,12 @@ a.sidebar__link:hover {
   .sidebar {
     width: 100%;
     gap: 14px;
-    padding: 16px;
+    padding: 14px 20px;
   }
 
   .sidebar__profile {
     justify-content: space-between;
+    height: auto;
   }
 
   .sidebar__menu {
