@@ -20,7 +20,7 @@ document.querySelectorAll('#daftar .info-item').forEach((item) => {
         const [namaRaw, ketRaw] = baris.split('|');
         const nama = namaRaw.trim();
         const keterangan = ketRaw ? ketRaw.trim() : '';
-        const file = nama.toLowerCase().replaceAll(' ', '-') + '.jpeg';
+        const file = nama.toLowerCase().replaceAll(' ', '-') + '.png';
 
         isi += `
           <figure class="teknik">
